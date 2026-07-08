@@ -324,6 +324,11 @@ h1 {
   transform: translateY(0);
 }
 
+.swal-footer{
+  display: flex;
+  justify-content: center;
+}
+
 @keyframes luxurySweep {
   0% {
     left: -65%;
@@ -398,3 +403,6 @@ h1 {
     display: none;
   }
 }
+
+
+
